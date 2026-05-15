@@ -1,0 +1,60 @@
+# ─── Go ───────────────────────────────────────────────────────────────────────
+dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+vendor/
+
+# pprof snapshots
+*.pprof
+cpu.prof
+mem.prof
+
+# ─── SQLite ───────────────────────────────────────────────────────────────────
+*.db-shm
+*.db-wal
+# do not ignore *.db itself — test fixtures may be committed
+
+# ─── Node / Vite / React ──────────────────────────────────────────────────────
+node_modules/
+trendsqueeze-dashboard/dist/
+trendsqueeze-dashboard/.vite/
+trendsqueeze-dashboard/.env
+trendsqueeze-dashboard/.env.*
+!trendsqueeze-dashboard/.env.example
+
+# Cloudflare Wrangler
+.wrangler/
+
+# ─── Environment & secrets ────────────────────────────────────────────────────
+*.env
+.env
+.env.*
+!.env.example
+# systemd EnvironmentFiles are on the Pi only — never commit
+/etc/trendsqueeze/
+
+# ─── OS ───────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# ─── IDE ──────────────────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ─── Logs ─────────────────────────────────────────────────────────────────────
+*.log
+
+# ─── Planning artifacts — DO NOT ignore ───────────────────────────────────────
+# _bmad-output/ is committed: PRD, Architecture, Epics, project-context.md
+# docs/ is committed: reqs.md, index.md
+.claude/
+.agents/
